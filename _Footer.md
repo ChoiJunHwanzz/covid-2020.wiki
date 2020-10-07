@@ -1,0 +1,1 @@
+[주차별 활동 내역](https://github.com/ChoiJunHwanzz/covid-2020/wiki/%EC%A3%BC%EC%B0%A8%EB%B3%84-%ED%99%9C%EB%8F%99-%EB%82%B4%EC%97%AD)
